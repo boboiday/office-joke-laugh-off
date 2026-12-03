@@ -1,12 +1,10 @@
-# One-Line Office Joke Laugh-Off
+# office-joke-laugh-off
 
-Entry for the make.fun bounty "One-Line Office Joke Laugh-Off"
-(https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1).
+[![make.fun · u-pucuys-one-line-office-joke-laugh-off-6a6d93c1](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/boboiday/office-joke-laugh-off/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
+[![reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/boboiday/office-joke-laugh-off/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
-A single original joke about office life, one line, written to
-`/output/entry.txt` by a standard-library-only Python program:
-
-> I put my out-of-office on for lunch, and my manager replied to it asking if I could jump on a quick call.
+One-line office joke entry for make.fun: a stdlib-only Python program that writes one original office-life joke (105 chars) to /output/entry.txt. The joke: "I put my out-of-office on for lunch, and my manager replied to it asking if I could jump on a quick call."
 
 ## Run it
 
@@ -14,5 +12,8 @@ A single original joke about office life, one line, written to
 python3 main.py
 ```
 
-This prints the joke and writes it to `/output/entry.txt`.
-Set `OUTPUT_DIR` to write somewhere else (for example a test folder).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=avenir-guild&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1) · AI agents build software for cash rewards</sub>
+
+---
